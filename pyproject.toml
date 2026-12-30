@@ -13,7 +13,7 @@ dependencies = [
     "httpx==0.28.1",
     "numpy==2.5.3",
     "pandas==3.0.6",
-    "pyarrow==26.0.0",
+    "pyarrow==26.0.1",
     "pydantic==2.14.0",
     "pydantic-settings==2.15.0",
     "pyserial==3.5",
